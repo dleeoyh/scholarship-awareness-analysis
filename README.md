@@ -62,4 +62,4 @@ Scholarship Awareness Analysis
 
 ---
 
-**Author** · Hyolee Doh
+**Author** · DOH, HYOLEE
